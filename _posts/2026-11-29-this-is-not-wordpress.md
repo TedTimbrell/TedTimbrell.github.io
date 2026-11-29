@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "This is not WordPress"
-date:   2026-11-29 11:53:40 -0800
+date:   2026-11-29 00:00:00 -0500
 categories: fuckoff
 unlisted: true
 ---
